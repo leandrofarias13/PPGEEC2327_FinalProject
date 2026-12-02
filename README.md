@@ -37,7 +37,7 @@ A HDNN de Liu et al. (2026) estima Q e r juntos, traço a traço, combinando dua
 O traço sísmico é descrito pelo modelo convolucional não estacionário de Margrave, escrito em função de $q = 1/Q$. Cada amostra $k$ (tempo duplo $t_k$, refletividade $r_k$) contribui com a wavelet $W$ já modificada pelo caminho acima dela:
 
 ```math
-s(t) = \mathcal F^{-1}\Big[W(\omega)\sum_k r_k\,e^{F(\omega)\,T_k}\,e^{-i\omega t_k}\Big],\qquad T_k = \Delta t\sum_{j<k} q_j .
+s(t) = \mathcal F^{-1}\Big[W(\omega)\sum_k r_k\,e^{F(\omega)\,T_k}\,e^{-i\omega t_k}\Big],\qquad T_k = \Delta t\sum_{j \lt k} q_j .
 ```
 
 Toda a lei de atenuação está na função $F(\omega)$: a parte real dá a perda de amplitude, e a imaginária, a dispersão (a velocidade de fase varia com a frequência). Para o KF,
