@@ -1,0 +1,9 @@
+# binários do Marmousi II (152 MB cada; baixados pelo notebook 01)
+data/*.bin
+data/*.part
+
+# arquivos do sistema e do Jupyter
+desktop.ini
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
